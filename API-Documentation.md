@@ -40,8 +40,7 @@
   "id": 1,
   "name": "John Doe",
   "username": "johndoe",
-  "email": "john@example.com",
-  "token": "jwt-token"
+  "email": "john@example.com"
 }
 
 ### Demo User
