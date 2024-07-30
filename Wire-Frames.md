@@ -1,0 +1,5 @@
+![LandingPage jpeg](https://github.com/user-attachments/assets/f21ac48c-83d8-415c-974a-6748368999ba)
+![HomePage](https://github.com/user-attachments/assets/ec6b1e67-68dc-4267-ba65-23ada3f76ca0)
+![CreateExpensePage](https://github.com/user-attachments/assets/570f24dc-7b08-45e6-8068-cb4dbff48dca)
+![CreateGroup](https://github.com/user-attachments/assets/7e123d0e-fc00-4465-b045-e51fbfa2592c)
+![ExpenseManagment](https://github.com/user-attachments/assets/53fc4fda-44e0-43b7-94c0-44176ccd8016)
